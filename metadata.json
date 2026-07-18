@@ -1,0 +1,6 @@
+{
+  "name": "Wildberries Future",
+  "description": "Русский цифровой футуризм — маркетплейс будущего Wildberries 2035 с ИИ-помощником, доставкой дронами и AR-примеркой.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
